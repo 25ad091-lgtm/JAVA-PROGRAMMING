@@ -8,7 +8,6 @@ public class accessmodifier {
         System.out.println(age);
         System.out.println(dept);
         System.out.println(name);
-
     }
     public static void main(String[] args){
         accessmodifier e=new accessmodifier();
