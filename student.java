@@ -1,3 +1,4 @@
+
 public class student {
 
     String name;
@@ -10,14 +11,15 @@ public class student {
         System.out.println("Roll No: " + rollno);
         System.out.println("Marks: " + marks);
     }
+
     public static void main(String[] args) {
+
         student s1 = new student();
+
         s1.name = "mashu";
         s1.rollno = 24;
         s1.marks = 87.65;
+
         s1.studentdetails();
     }
 }
-
-    
-

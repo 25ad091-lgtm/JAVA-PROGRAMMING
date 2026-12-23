@@ -1,23 +1,27 @@
-class milk{
-    void display(){
-        System.out.println("cow gives milk!");
-    }
-}
-class curd extends milk{
-    void healthy(){
-        System.out.println("healthy curd is derived from milk");
-    }
 
-}
-class panner extends milk{
-    void protein(){
-        System.out.println("protein panner is derived from milk");
+class Milk {
+    void display() {
+        System.out.println("Cow gives milk!");
     }
 }
-class hierarchical{
-    public static void main(String[] args){
-        curd c=new curd();
-        panner p=new panner();
+
+class Curd extends Milk {
+    void healthy() {
+        System.out.println("Healthy curd is derived from milk");
+    }
+}
+
+class Paneer extends Milk {
+    void protein() {
+        System.out.println("Protein paneer is derived from milk");
+    }
+}
+
+public class hierarchical {
+    public static void main(String[] args) {
+
+        Curd c = new Curd();
+        Paneer p = new Paneer();
 
         c.display();
         c.healthy();
@@ -25,38 +29,4 @@ class hierarchical{
         p.display();
         p.protein();
     }
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-public class hierarchical {
-
-
-
-
-
-    
 }
