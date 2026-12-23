@@ -1,27 +1,43 @@
 import java.util.Scanner;
-public class employee {
+class Employee{
     String name;
-    long salary;
-
-    void display(String str,long sal){
-        System.out.println("--employeedetails---");
-        System.out.println("employee_name:" +str);
-        System.out.println("employee_salary:"+sal);
-
+    int employeeid;
+    int salary;
+    Employee(String name,int employeeid,int salary){
+        this.name=name;
+        this.employeeid=employeeid;
+        this.salary=salary;
     }
-    public static void main(String[] args){
-        Scanner sc=new Scanner(System.in);
-        employee obj=new employee();
-        System.out.println("enter a employee name:");
-        String str=sc.nextLine();
-
-        System.out.println("enter a salary:");
-        long sal=sc.nextLong();
-
-        obj.display(str,sal);
-        sc.close();
-        
+}
+class Manager extends Employee{
+    int bonus;
+    Manager(String name,int employeeid,int salary,int bonus){
+        super(name,employeeid,salary);
+        this.bonus=bonus;
+    } 
+    int  calculateToSalary(){
+        return salary+bonus;
+    }
+    void displaydetails(){
+        System.out.println("Employee Name:" +name);
+        System.out.println("Employee ID:" +employeeid);
+        System.out.println("basis salary:" +salary);
+        System.out.println("bonus:" +bonus);
+        System.out.println("Total salary:" +calculateToSalary());
 
     }
     
+}
+public class employee{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String name=sc.nextLine();
+        int employeeid=sc.nextInt();
+        int salary=sc.nextInt();
+        int bonus =sc.nextInt();
+
+        Manager m=new Manager(name,employeeid,salary,bonus);
+        m.displaydetails();
+
+    }
 }
