@@ -10,7 +10,7 @@ public class javacollection5 {
         List<Integer>validNumbers=new ArrayList<>();
         boolean hasInvalidInput=false;
 
-        for(String num:numbers){
+        for(String num:numbers){//for each
             try{
                 validNumbers.add(Integer.parseInt(num));
             }catch(NumberFormatException e){
